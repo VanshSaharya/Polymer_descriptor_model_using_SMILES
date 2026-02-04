@@ -305,36 +305,43 @@ technology for modern materials innovation.
 Kawabata, S., Sato, N., Akutsu, K., & Yamamoto, M. (2005). PolyInfo: Polymer
 Database for Polymer Properties and Chemical Structures. National Institute for
 Materials Science (NIMS). Retrieved from https://polymer.nims.go.jp
+
 2. Polymer Genome Database
 
 Mannodi-Kanakkithodi, A., Pilania, G., Huan, T. D., Lookman, T., & Ramprasad, R.
 (2016). Machine learning strategy for accelerated design of polymer dielectrics.
 Scientific Reports, 6 (20952). https://doi.org/10.1038/srep
+
 3. PoLyInfo Chemical Structure Dataset
 
 Otsuka, S., & Yamamoto, M. (2013). PoLyInfo: Polymer Property Database for
 Informatics. Journal of Cheminformatics, 5 (1), 20.
 https://doi.org/10.1186/1758-2946-5-
+
 4. Materials Project – Polymers Extension
 
 Jain, A., Ong, S. P., Hautier, G., Chen, W., Richards, W. D., Dacek, S., ... & Ceder, G.
 (2013). The Materials Project: A materials genome approach to accelerating
 materials innovation. APL Materials, 1 (1), 011002.
 https://doi.org/10.1063/1.
+
 5. ChemSpider (for monomer structures & SMILES expansion)
 
 Pence, H. E., & Williams, A. J. (2010). ChemSpider: An online chemical
 information resource. Journal of Chemical Education, 87 (11), 1123–1124.
 https://doi.org/10.1021/ed100697w
+
 6. PubChem (for polymer monomer data and SMILES mapping)
 
 Kim, S., Chen, J., Cheng, T., Gindulyte, A., He, J., He, S., ... & Bolton, E. E. (2021).
 PubChem in 2021: New data content and improved web interfaces. Nucleic Acids
 Research, 49 (D1), D1388–D1395. https://doi.org/10.1093/nar/gkaa
+
 7. Polymer Handbook (for physical property references)
 
 Brandrup, J., Immergut, E. H., & Grulke, E. A. (Eds.). (1999). Polymer Handbook
 (4th ed.). Wiley-Interscience. ISBN: 978-0471166286.
+
 8. Kuenneth, C., & Ramprasad, R. (2022). polyOne Data Set – 100 million
 polymers including 29 properties [Dataset]. Zenodo.
 https://doi.org/10.5281/zenodo.
